@@ -42,6 +42,9 @@ chat:
       endpoint_url: "https://api.anthropic.com/v1/models"
       params:
         limit: "1000"
+  anthropic_oauth:
+    name: Anthropic OAuth (Claude Code)
+    litellm_provider: anthropic
   cometapi:
     name: CometAPI
     litellm_provider: cometapi
